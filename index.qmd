@@ -7,13 +7,13 @@ about:
     - icon: mortarboard
       text: University of Konstanz
       href: https://www.exc.uni-konstanz.de/ungleichheit/ueber-uns/personen/alle-clustermitglieder/haenze-niklas/
-    - icon: orcid
+    - icon: person-vcard
       text: Orcid
       href: https://orcid.org/0000-0003-4626-7061
     - icon: bluesky
       text: Bluesky
       href: https://bsky.app/profile/nikhaenze.bsky.social
-    - icon: graduation-cap
+    - icon: google
       text: Google Scholar
       href: https://scholar.google.com/citations?user=qm9uKqcAAAAJ&hl=en&oi=ao
     - icon: envelope
@@ -27,9 +27,8 @@ about:
 
 I am Niklas Hänze, a Postdoctoral Researcher at the Department of Politics and Public Administration and the Cluster of Excellence <i>The Politics of Inequality</i> at the University of Konstanz. I study how political institutions and international organizations shape responses to environmental risks and how those responses feed back into political behavior and social outcomes.
 
-A central thread running through my research is how domestic and international political institutions shape populations' exposure and vulnerability to climate impacts. At the domestic level, I examine how political factors like armed conflict amplify vulnerability to natural hazards, turning environmental events into humanitarian crises. At the international level, I study the allocation of climate finance: what drives how adaptation and mitigation aid is distributed sub-nationally, and whether multilateral funding reaches those most at risk. A third line of research explores the feedback loop in the other direction: how environmental shocks shape political behavior and institutions, affecting trust, conflict dynamics, and long-term climate adaptation.
 
-My work has been published in <i>Political Geography</i>, the <i>Journal of Peace Research</i>, and <i>Africa Spectrum</i>. Methodologically, I primarily rely on quantitative and spatial approaches to causal inference. I received my PhD degree from the University of Konstanz in March 2026 (summa cum laude). Prior to my doctoral studies, I earned a BA from Osnabrück University and an MA from the University of Konstanz. I'm also the recipient of the Christiane-Rajewsky-Award (2023) by the <i>German Association for Peace and Conflict Studies</i> (Arbeitsgemeinschaft für Friedens- und Konfliktforschung).
+My work has been published, among others, in <i>Political Geography</i>, the <i>Journal of Peace Research</i>, and <i>Africa Spectrum</i>. Methodologically, I primarily rely on quantitative and spatial approaches to causal inference. I received my PhD degree from the University of Konstanz in March 2026 (summa cum laude). Prior to my doctoral studies, I earned a BA from Osnabrück University and an MA from the University of Konstanz. I'm also the recipient of the Christiane-Rajewsky-Award (2023) by the <i>German Association for Peace and Conflict Studies</i> (Arbeitsgemeinschaft für Friedens- und Konfliktforschung).
 
 
 

@@ -8,7 +8,7 @@ This is Niklas Hänze's personal academic website, built with **Quarto** and dep
 - `_quarto.yml` — site configuration (navigation, theme, output settings)
 - `html/styles.scss` — custom SCSS on top of Bootstrap "pulse" theme
 - `index.qmd` — homepage (jolla template with profile picture)
-- `projects/index.qmd` — research interests
+- `legacy/` — retired sources (e.g. the former Research page, `legacy/projects/index.qmd`); excluded from rendering via `project.render` in `_quarto.yml`
 - `publications/index.qmd` — publications and working papers
 - `teaching/index.qmd` — teaching activities
 - `cv/index.qmd` — CV with embedded PDF

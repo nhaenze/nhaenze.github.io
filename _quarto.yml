@@ -11,8 +11,6 @@ website:
     
     # your sub-pages
     left:
-      - text: "Research"
-        href: projects/index.qmd
       - text: "Publications"
         href: publications/index.qmd
       - text: "Teaching"
@@ -26,6 +24,9 @@ website:
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!legacy/"
  
   preview: 
     port: 22222
